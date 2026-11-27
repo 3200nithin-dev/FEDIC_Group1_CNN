@@ -1,0 +1,56 @@
+Time resolution is 1 ps
+Processing image 0
+PASS Image 0: Predicted=0 Expected=0
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 1
+PASS Image 1: Predicted=1 Expected=1
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 2
+PASS Image 2: Predicted=2 Expected=2
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 3
+PASS Image 3: Predicted=8 Expected=8
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 4
+PASS Image 4: Predicted=4 Expected=4
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 5
+PASS Image 5: Predicted=6 Expected=6
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 6
+PASS Image 6: Predicted=6 Expected=6
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 7
+PASS Image 7: Predicted=7 Expected=7
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 8
+PASS Image 8: Predicted=8 Expected=8
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+Processing image 9
+PASS Image 9: Predicted=9 Expected=9
+Accepted pixels: 784
+Pooled features: 1352
+Processing cycles: 53621
+================================
+PASS: All 10 images verified
+PASS: All 100 FC scores matched
+================================
+$finish called at time : 21450520 ns : File "tb/tb_cnn_export.sv" Line 233

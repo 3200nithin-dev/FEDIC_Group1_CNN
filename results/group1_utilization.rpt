@@ -1,0 +1,34 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Fri Nov 20 20:51:36 2026
+| Host         : Windows (64-bit)
+| Command      : report_utilization -hierarchical -file group1_utilization.rpt
+| Design       : cnn_top
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+|    Instance   |   Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+| cnn_top       |      (top) |      18438 |      18422 |       0 |   16 | 8052 |      0 |      0 |         80 |
+|   (cnn_top)   |      (top) |         15 |         15 |       0 |    0 |   26 |      0 |      0 |          0 |
+|   conv_inst   |   cnn_conv |       1870 |       1870 |       0 |    0 |  297 |      0 |      0 |          0 |
+|   fc_inst     |     cnn_fc |       1590 |       1590 |       0 |    0 |  400 |      0 |      0 |         80 |
+|   pool_inst   |   cnn_pool |      11158 |      11158 |       0 |    0 | 7077 |      0 |      0 |          0 |
+|   relu_inst   |   cnn_relu |        128 |        128 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   window_inst | cnn_window |       3697 |       3681 |       0 |   16 |  252 |      0 |      0 |          0 |
++---------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+
+

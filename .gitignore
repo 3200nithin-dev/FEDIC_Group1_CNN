@@ -1,0 +1,25 @@
+# Vivado generated project/build/simulation files
+/CNN/
+*.xpr
+*.jou
+*.wdb
+*.dcp
+*.bit
+*.ltx
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+xsim.dir/
+
+# Local training data and Python environment
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+/data/
+
+# Regenerated output, retained verified results are in results/
+/hardware_output.txt
